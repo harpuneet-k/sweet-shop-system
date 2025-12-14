@@ -80,7 +80,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       <footer className="border-t border-border bg-muted/30 py-12">
         <div className="container mx-auto px-4 text-center text-muted-foreground">
           <p className="font-display text-lg font-bold text-foreground mb-2">Sweet Dreams Patisserie</p>
-          <p className="text-sm">Crafted with ❤️ and 🍬 by Replit Design</p>
+          <p className="text-sm">Crafted with ❤️ and 🍬</p>
         </div>
       </footer>
     </div>

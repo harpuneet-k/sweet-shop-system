@@ -45,12 +45,17 @@ interface AdminSweetFormProps {
   sweetToEdit?: Sweet | null;
 }
 
-// Mock image options for simplicity
+// Updated Image Options
 const IMAGE_OPTIONS = [
   { label: 'Donut', value: '/attached_assets/generated_images/pink_frosted_donut_with_sprinkles.png' },
   { label: 'Cupcake', value: '/attached_assets/generated_images/strawberry_cupcake_with_swirl_frosting.png' },
   { label: 'Macarons', value: '/attached_assets/generated_images/box_of_colorful_macarons.png' },
   { label: 'Truffle', value: '/attached_assets/generated_images/gourmet_chocolate_truffle.png' },
+  { label: 'Lemon Tart', value: '/attached_assets/generated_images/lemon_meringue_tart_with_toasted_peaks.png' },
+  { label: 'Eclair', value: '/attached_assets/generated_images/classic_chocolate_eclair.png' },
+  { label: 'Lollipop', value: '/attached_assets/generated_images/swirly_rainbow_lollipop.png' },
+  { label: 'Cheesecake', value: '/attached_assets/generated_images/new_york_cheesecake_slice.png' },
+  { label: 'Gummy Bears', value: '/attached_assets/generated_images/colorful_gummy_bear_mix.png' },
 ];
 
 export function AdminSweetForm({ open, onOpenChange, sweetToEdit }: AdminSweetFormProps) {

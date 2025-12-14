@@ -6,6 +6,11 @@ import donutImg from '@assets/generated_images/pink_frosted_donut_with_sprinkles
 import macaronImg from '@assets/generated_images/box_of_colorful_macarons.png';
 import truffleImg from '@assets/generated_images/gourmet_chocolate_truffle.png';
 import cupcakeImg from '@assets/generated_images/strawberry_cupcake_with_swirl_frosting.png';
+import lemonTartImg from '@assets/generated_images/lemon_meringue_tart_with_toasted_peaks.png';
+import eclairImg from '@assets/generated_images/classic_chocolate_eclair.png';
+import lollipopImg from '@assets/generated_images/swirly_rainbow_lollipop.png';
+import cheesecakeImg from '@assets/generated_images/new_york_cheesecake_slice.png';
+import gummyBearImg from '@assets/generated_images/colorful_gummy_bear_mix.png';
 
 export type UserRole = 'user' | 'admin';
 
@@ -82,6 +87,51 @@ const INITIAL_SWEETS: Sweet[] = [
     description: 'Dark chocolate ganache rolled in cocoa and topped with edible gold.',
     image: truffleImg,
   },
+  {
+    id: '5',
+    name: 'Zesty Lemon Tart',
+    category: 'Tarts',
+    price: 5.50,
+    quantity: 10,
+    description: 'Crisp pastry shell filled with tangy lemon curd and topped with toasted meringue.',
+    image: lemonTartImg,
+  },
+  {
+    id: '6',
+    name: 'Classic Chocolate Éclair',
+    category: 'Pastries',
+    price: 4.00,
+    quantity: 15,
+    description: 'Choux pastry filled with vanilla pastry cream and topped with dark chocolate fondant.',
+    image: eclairImg,
+  },
+  {
+    id: '7',
+    name: 'Rainbow Whirl Lollipop',
+    category: 'Candy',
+    price: 2.00,
+    quantity: 100,
+    description: 'Giant handmade swirly lollipop with mixed fruit flavors.',
+    image: lollipopImg,
+  },
+  {
+    id: '8',
+    name: 'New York Berry Cheesecake',
+    category: 'Cakes',
+    price: 6.50,
+    quantity: 8,
+    description: 'Rich and creamy baked cheesecake topped with a fresh berry compote.',
+    image: cheesecakeImg,
+  },
+  {
+    id: '9',
+    name: 'Gummy Bear Mix (200g)',
+    category: 'Candy',
+    price: 3.50,
+    quantity: 30,
+    description: 'A colorful mix of soft and chewy fruit-flavored gummy bears.',
+    image: gummyBearImg,
+  },
 ];
 
 export const useSweetStore = create<SweetState>()(
@@ -132,7 +182,7 @@ export const useSweetStore = create<SweetState>()(
       resetStore: () => set({ sweets: INITIAL_SWEETS, user: null, cart: [] })
     }),
     {
-      name: 'sweet-shop-storage',
+      name: 'sweet-shop-storage-v2', // Changed version to force update
     }
   )
 );

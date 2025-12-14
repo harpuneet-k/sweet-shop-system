@@ -10,6 +10,15 @@ A modern, full-stack capable Sweet Shop Management System designed for a whimsic
 - **Admin Dashboard:** Protected route for administrators to Add, Edit, Delete, and Restock sweets.
 - **Responsive Layout:** Optimized for both desktop and mobile devices.
 
+## Application Screenshots
+### Hero Section
+![Hero Section](attached_assets/generated_images/hero_background_of_a_whimsical_sweet_shop.png)
+
+### Delicious Treats
+| | | |
+|:---:|:---:|:---:|
+| ![Donut](attached_assets/generated_images/pink_frosted_donut_with_sprinkles.png) <br> **Galaxy Donut** | ![Macarons](attached_assets/generated_images/box_of_colorful_macarons.png) <br> **Parisian Macarons** | ![Cupcake](attached_assets/generated_images/strawberry_cupcake_with_swirl_frosting.png) <br> **Dream Cupcake** |
+
 ## Tech Stack
 - **Frontend:** React, TypeScript, Vite
 - **Styling:** Tailwind CSS, Framer Motion, Shadcn UI
